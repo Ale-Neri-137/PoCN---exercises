@@ -1,6 +1,7 @@
 # Data
 
 This dataset was supplied for the course *Physics of Complex Networks: Structure and Dynamics*.
+As of now the data is absent as I am not sure if it was intended to be publicly available.
 
 ## Italian mobility
 
